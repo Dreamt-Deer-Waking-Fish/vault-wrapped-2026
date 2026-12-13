@@ -1,0 +1,11 @@
+{
+  "id": "vault-wrapped-2026",
+  "name": "Vault Wrapped 2026",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.7",
+  "description": "Generate a private 2026 year-in-review dashboard, writing heatmap, tag breakdown, streak tracker, and shareable summary card from your local vault.",
+  "author": "NovaDev Studio",
+  "authorUrl": "https://github.com/Dreamt-Deer-Waking-Fish",
+  "fundingUrl": "https://xiaostarfire.com/creators/novadev-studio/products/vault-wrapped-pro-v1/",
+  "isDesktopOnly": false
+}

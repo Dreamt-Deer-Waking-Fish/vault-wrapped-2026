@@ -1,0 +1,35 @@
+{
+  "name": "vault-wrapped-2026",
+  "version": "1.0.0",
+  "description": "Private local 2026 year-in-review dashboard, writing heatmap, and PNG card generator for Obsidian vaults.",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "lint": "eslint .",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "wrapped",
+    "analytics",
+    "heatmap",
+    "year-in-review"
+  ],
+  "author": "NovaDev Studio",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/node": "^22.15.17",
+    "esbuild": "^0.25.5",
+    "eslint": "^9.39.4",
+    "eslint-plugin-obsidianmd": "^0.6.0",
+    "globals": "^17.6.0",
+    "jiti": "^2.6.1",
+    "obsidian": "latest",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.59.1"
+  }
+}

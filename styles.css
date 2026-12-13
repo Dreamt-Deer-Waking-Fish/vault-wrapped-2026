@@ -1,0 +1,332 @@
+.vw-modal {
+  width: min(860px, 92vw);
+  max-width: 92vw;
+}
+
+.vw-loading,
+.vw-error,
+.vw-muted {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.vw-error {
+  color: var(--text-error);
+}
+
+.vw-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.vw-eyebrow {
+  display: block;
+  font-size: var(--font-ui-smaller);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-accent);
+  font-weight: 600;
+}
+
+.vw-title {
+  margin: 4px 0 0;
+  font-size: 1.65em;
+}
+
+.vw-archetype {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  padding: 10px 14px;
+  max-width: 340px;
+}
+
+.vw-badge {
+  display: inline-block;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--text-on-accent);
+  background: var(--interactive-accent);
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.vw-archetype-title {
+  font-weight: 700;
+  font-size: 1.05em;
+}
+
+.vw-archetype-sub {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.vw-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 18px;
+}
+
+.vw-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.vw-kpi-card {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  padding: 12px 14px;
+}
+
+.vw-kpi-label {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.vw-kpi-value {
+  font-size: 1.65em;
+  font-weight: 800;
+  margin: 4px 0 2px;
+  color: var(--text-normal);
+}
+
+.vw-kpi-hint {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+}
+
+.vw-section {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.vw-section-title {
+  margin: 0 0 10px;
+  font-size: 0.95em;
+  font-weight: 700;
+}
+
+.vw-heatmap-scroll {
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.vw-heatmap-grid {
+  display: grid;
+  grid-template-rows: repeat(7, 11px);
+  grid-auto-flow: column;
+  grid-auto-columns: 11px;
+  gap: 3px;
+  width: max-content;
+}
+
+.vw-cell {
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+}
+
+.vw-cell-empty {
+  background: transparent;
+}
+
+.vw-cell-l0 {
+  background: var(--background-modifier-border);
+}
+
+.vw-cell-l1 {
+  background: color-mix(in srgb, var(--interactive-accent) 30%, var(--background-primary));
+}
+
+.vw-cell-l2 {
+  background: color-mix(in srgb, var(--interactive-accent) 55%, var(--background-primary));
+}
+
+.vw-cell-l3 {
+  background: color-mix(in srgb, var(--interactive-accent) 80%, var(--background-primary));
+}
+
+.vw-cell-l4 {
+  background: var(--interactive-accent);
+}
+
+.vw-split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+}
+
+.vw-tag-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vw-tag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: var(--font-ui-small);
+}
+
+.vw-tag-name {
+  color: var(--text-accent);
+  font-weight: 600;
+}
+
+.vw-tag-count {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+
+.vw-bar-chart {
+  display: grid;
+  grid-template-columns: repeat(24, 1fr);
+  align-items: end;
+  gap: 3px;
+  height: 86px;
+  padding-top: 6px;
+}
+
+.vw-bar-col {
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.vw-bar {
+  width: 100%;
+  background: var(--interactive-accent);
+  border-radius: 2px 2px 0 0;
+  opacity: 0.85;
+}
+
+.vw-bar-h0 { height: 4%; opacity: 0.2; }
+.vw-bar-h1 { height: 12%; }
+.vw-bar-h2 { height: 22%; }
+.vw-bar-h3 { height: 32%; }
+.vw-bar-h4 { height: 42%; }
+.vw-bar-h5 { height: 52%; }
+.vw-bar-h6 { height: 62%; }
+.vw-bar-h7 { height: 72%; }
+.vw-bar-h8 { height: 82%; }
+.vw-bar-h9 { height: 92%; }
+.vw-bar-h10 { height: 100%; }
+
+.vw-bar-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+}
+
+.vw-month-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.vw-month-row {
+  display: grid;
+  grid-template-columns: 34px 1fr 38px;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--font-ui-smaller);
+}
+
+.vw-month-label,
+.vw-month-val {
+  color: var(--text-muted);
+}
+
+.vw-month-val {
+  text-align: right;
+}
+
+.vw-month-track {
+  height: 8px;
+  background: var(--background-primary);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.vw-month-fill {
+  height: 100%;
+  background: var(--interactive-accent);
+  border-radius: 999px;
+}
+
+.vw-w0 { width: 0%; }
+.vw-w1 { width: 10%; }
+.vw-w2 { width: 20%; }
+.vw-w3 { width: 30%; }
+.vw-w4 { width: 40%; }
+.vw-w5 { width: 50%; }
+.vw-w6 { width: 60%; }
+.vw-w7 { width: 70%; }
+.vw-w8 { width: 80%; }
+.vw-w9 { width: 90%; }
+.vw-w10 { width: 100%; }
+
+.vw-note-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.vw-note-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--font-ui-small);
+}
+
+.vw-note-link {
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vw-note-meta {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  flex-shrink: 0;
+}
+
+.vw-pro-footer {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--background-modifier-border);
+  font-size: var(--font-ui-smaller);
+}
+
+.vw-pro-link {
+  font-weight: 600;
+}
